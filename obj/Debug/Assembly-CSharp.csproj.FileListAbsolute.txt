@@ -1,0 +1,2 @@
+C:\Users\jedfr\Desktop\Create With Code\Platformer\obj\Debug\Assembly-CSharp.csprojAssemblyReference.cache
+C:\Users\jedfr\Desktop\Create With Code\Platformer\obj\Debug\Assembly-CSharp.csproj.CoreCompileInputs.cache
