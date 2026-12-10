@@ -63,11 +63,11 @@ A few other elements were implemented for feedback and game juice, like the Hakk
 - Demonstration: https://youtu.be/HTjmFUme_6Q?si=PiNEtl_gfeskby64&t=1350 (Player quits on this level)
 - Comments from the Jam: https://itch.io/jam/touhou-pride-4/rate/1590164
 - Notably:
-- - Positive Comments:
-  - - "The core mechanic is pretty rad. The levels are perfectly tailored too so that was a good challenge."
-  - - "it's nice. rough around the edges in almost every way, but it's got that flash game charm. the mini-hakkero being mouse based reminds me a bit of the platforming in No Time to Explain, with the player controlling closer to Celeste. a nice foundation."
+  -  Positive Comments:
+    - "The core mechanic is pretty rad. The levels are perfectly tailored too so that was a good challenge."
+    - "it's nice. rough around the edges in almost every way, but it's got that flash game charm. the mini-hakkero being mouse based reminds me a bit of the platforming in No Time to Explain, with the player controlling closer to Celeste. a nice foundation."
   - Negative Comments:
-  - - Many complaints on how you can backtrack rooms on accident
+    - Many complaints on how you can backtrack rooms on accident
     - "It feels like the game expects me to pull quick trick shot maneuvers with it while in reality it is a really imprecise feeling control scheme because of how long it takes to actually maneuvar, both in general and to keep up with the players current position."
     - "I also couldn't get past the final room of the Metal Element room, as it required far too many precise mouse movements far too quickly for me to handle."
     - "If you were making a rage game, thumbs up, goals met and the above issues are likely intended. If you werent, please take mind to the above."
